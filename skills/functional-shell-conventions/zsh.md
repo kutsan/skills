@@ -1,14 +1,16 @@
-# Zsh — config & scripts (extends POSIX sh)
+# Zsh — scripts (extends POSIX sh)
 
-Zsh config _is_ the imperative shell — prompts, hooks, and completions are effectful by nature. Where a config helper carries real logic, keep it pure and compose it.
+Prompts, hooks, and completions are effectful by nature — they _are_ the imperative shell. Where one carries real logic, move that logic into pure functions and compose them.
 
 **Portable-first.** Default to forms that also parse as POSIX/bash; reach for zsh-only features only when functionality requires them and no portable equivalent exists. Portable forms get broader tool support and read clearly to anyone coming from bash — even in zsh-only code.
 
 ## Initialization
 
 - `#!/usr/bin/env zsh` as the shebang for executable scripts.
-- Start autoloaded functions and sourced scripts with `emulate -L zsh` to localize options to zsh defaults; add `-o <opt>` for specifics (e.g. `emulate -L zsh -o extended_glob`).
-- Write `setopt` names in `UPPER_SNAKE_CASE`.
+- Strict mode for executed scripts: `setopt ERR_EXIT NO_UNSET PIPE_FAIL WARN_CREATE_GLOBAL` right after the shebang. `WARN_CREATE_GLOBAL` reports any function that creates a global, such as an undeclared loop variable. A file sourced into an interactive shell (`.zshrc` and what it sources) takes none of these: `ERR_EXIT` there closes the terminal on the first failing command.
+- Start autoloaded functions with `emulate -L zsh` to localize options to zsh defaults; add `-o <opt>` for specifics (e.g. `emulate -L zsh -o EXTENDED_GLOB`).
+- A sourced file has no enclosing function, so `emulate -L` at its top resets the sourcing shell's options. Wrap the file's body in an anonymous function instead, `() { emulate -L zsh; ... }`; aliases and functions defined inside it stay global.
+- Write option names in `UPPER_SNAKE_CASE`, in `setopt` and `emulate -o` alike.
 
 ## Control flow
 
