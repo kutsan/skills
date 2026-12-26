@@ -34,8 +34,8 @@
   "server/development/node": "Node.js specifically: the Node runtime, its APIs, ecosystem, and Node-based server development.",
   "tech-culture": "Tech industry and developer culture: commentary, history, people and companies, career and ways-of-working, opinion essays, and the social/cultural side of software. Not how-to or reference material — that belongs in a topic tag. Distinct from blogs (a source type) — tech-culture is about subject matter.",
   "terminal": "The terminal and command-line environment, OS-agnostic. Holds directly any general terminal/CLI content (terminal emulators like Ghostty, SSH, general CLI workflow) that doesn't fit a child.",
-  "terminal/dotfiles": "Dotfiles and the configuration/ricing community: shared dotfiles repos, system and shell configuration setups, and config inspiration. Broader than just Neovim — covers whole-environment dotfiles.",
-  "terminal/shell": "Shells and shell usage: bash/zsh/fish, shell scripting, shell configuration, SSH, and understanding how shells work.",
+  "terminal/dotfiles": "Dotfiles and the configuration/ricing community: shared dotfiles repos, shared system and shell setups, and config inspiration. Broader than just Neovim — covers whole-environment dotfiles. How-to articles on configuring a shell go to terminal/shell.",
+  "terminal/shell": "Shells and shell usage: bash/zsh/fish, shell scripting, how to configure a shell, and understanding how shells work. Setups that people share go to terminal/dotfiles.",
   "terminal/tooling": "Command-line tools and utilities: CLI programs, terminal productivity tools, and tooling that lives in the terminal but isn't a shell, editor, or dotfiles setup.",
   "vcs": "Version control as a concern. Holds directly any general version-control content; children narrow to a specific system. (Parent kept to accommodate non-git VCS later.)",
   "vcs/git": "Git specifically: git commands and workflows, branching strategies, git internals, and Git hosting/collaboration.",
@@ -43,5 +43,5 @@
   "web/accessibility": "Web accessibility: a11y standards (WCAG, ARIA), inclusive design, assistive technology, and accessible front-end implementation.",
   "web/development": "Front-end / client-side web development: HTML, JavaScript in the browser, frameworks, browser APIs, performance, and general web app implementation. The catch-all for web building that isn't specifically styling or accessibility.",
   "web/styling": "Web styling and presentation: CSS, layout techniques, design tokens, styling frameworks and methodologies, animations, and the visual implementation layer of the web.",
-  "blogs": "Blogs and personal sites worth following as sources: individual writers' sites, company engineering blogs, and ongoing publications. A source-type tag (where it comes from) rather than a subject tag (what it's about) — a post may also carry a topic tag."
+  "blogs": "Blogs and personal sites worth following as sources: individual writers' sites, company engineering blogs, and ongoing publications. A source-type tag (where it comes from) rather than a subject tag (what it's about). Only for a link to a whole blog or site; a single post gets its topic tag."
 }
